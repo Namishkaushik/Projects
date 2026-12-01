@@ -1,0 +1,4 @@
+atash-env/
+.env
+__pycache__/
+*.csv
